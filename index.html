@@ -239,7 +239,7 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
   <div class="ld"><svg width="14" height="10" viewBox="0 0 18 14" fill="none"><path d="M9 1L17 13H1L9 1Z" fill="white"/></svg></div>
   <div class="ph-brand">
     <h1>Versand-Checkliste</h1>
-    <div class="sub" id="phsub">64 Aufträge · Stand 15.12.2026</div>
+    <div class="sub" id="phsub">64 Aufträge · Stand 16.12.2026</div>
   </div>
   <div class="spacer"></div>
   <button class="back" id="backBtn" onclick="closeCl()">‹ Übersicht</button>
@@ -1964,7 +1964,7 @@ für lichtes Öffnungsmaß von: 840 x 1960 mm (BxH)</div>
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Schiebetür · 1 Festelement<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Schiebetür · 1 Festelement<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -2349,7 +2349,7 @@ für lichtes Öffnungsmaß von: 3168 x 2681 mm (BxH)
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -2423,7 +2423,7 @@ für lichtes Öffnungsmaß von: 3168 x 2681 mm (BxH)
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Schiebetür<br>Phase: Fräsen RD+ED</div>
+        <div class="l3-aufbau-b">Schiebetür<br>Phase: Kommissionierung DS+BR</div>
       </div>
       <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -2454,7 +2454,7 @@ für lichtes Öffnungsmaß von: 3168 x 2681 mm (BxH)
     <div class="l3-right" style="width:100%">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür · Blockzarge · 2 Festelemente<br>Phase: Fräsen RD+ED</div>
+        <div class="l3-aufbau-b">Drehtür · Blockzarge · 2 Festelemente<br>Phase: Kommissionierung DS+BR</div>
       </div>
       <div class="l3-warn">⚠ Satiniertes Glas prüfen</div>
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -3402,7 +3402,7 @@ function closeCl(){
   document.getElementById('overview').style.display='block';
   document.getElementById('backBtn').style.display='none';
   document.getElementById('printBtn').style.display='none';
-  document.getElementById('phsub').textContent='64 Aufträge · Stand 15.12.2026';
+  document.getElementById('phsub').textContent='64 Aufträge · Stand 16.12.2026';
   document.querySelectorAll('.checklist').forEach(function(c){c.classList.remove('show');});
 }
 function setChip(el){
