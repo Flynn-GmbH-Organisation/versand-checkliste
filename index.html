@@ -239,7 +239,7 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
   <div class="ld"><svg width="14" height="10" viewBox="0 0 18 14" fill="none"><path d="M9 1L17 13H1L9 1Z" fill="white"/></svg></div>
   <div class="ph-brand">
     <h1>Versand-Checkliste</h1>
-    <div class="sub" id="phsub">80 Aufträge · Stand 18.12.2026</div>
+    <div class="sub" id="phsub">90 Aufträge · Stand 21.12.2026</div>
   </div>
   <div class="spacer"></div>
   <button class="back" id="backBtn" onclick="closeCl()">‹ Übersicht</button>
@@ -248,10 +248,10 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
 
 <div id="overview">
   <div class="stat-row">
-    <div class="stat">       <div class="v">80</div><div class="l">Aufträge gesamt</div></div>
+    <div class="stat">       <div class="v">90</div><div class="l">Aufträge gesamt</div></div>
     <div class="stat red">   <div class="v">4</div>  <div class="l">Kritisch (&gt;10 mm)</div></div>
-    <div class="stat amber"> <div class="v">23</div><div class="l">Prüfen</div></div>
-    <div class="stat green"> <div class="v">53</div><div class="l">Ohne Befund</div></div>
+    <div class="stat amber"> <div class="v">32</div><div class="l">Prüfen</div></div>
+    <div class="stat green"> <div class="v">54</div><div class="l">Ohne Befund</div></div>
   </div>
   <div class="toolbar">
     <div class="search">
@@ -259,7 +259,7 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
       <input id="q" type="text" placeholder="Auftragsnummer suchen…" oninput="applyFilter()" autocomplete="off">
     </div>
     <div class="chips">
-      <button class="chip active" data-f="all"   onclick="setChip(this)">Alle <span class="cn">80</span></button>
+      <button class="chip active" data-f="all"   onclick="setChip(this)">Alle <span class="cn">90</span></button>
       <button class="chip"        data-f="red"   onclick="setChip(this)">Kritisch <span class="cn">4</span></button>
       <button class="chip"        data-f="warn"  onclick="setChip(this)">Warnung</button>
       <button class="chip"        data-f="nofg"  onclick="setChip(this)">Ohne Zeichnung</button>
@@ -337,6 +337,15 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
     <div class="oc-dot-col"></div>
     <div class="oc-body"><div class="oc-nr">S07875</div><div class="oc-typ">Drehtür</div></div>
     <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="oc-prog" id="p_S07875">0/18</span></div>
+  </button>
+<button class="oc lvl-green" data-nr="S07977" data-level="green"
+      data-fg="1"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S07977')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S07977</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="oc-prog" id="p_S07977">0/19</span></div>
   </button>
 <button class="oc lvl-green" data-nr="S08028" data-level="green"
       data-fg="1"
@@ -797,6 +806,15 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
     <div class="oc-body"><div class="oc-nr">S08706</div><div class="oc-typ">Drehtür</div></div>
     <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="oc-prog" id="p_S08706">0/11</span></div>
   </button>
+<button class="oc lvl-amber" data-nr="S08711" data-level="amber"
+      data-fg="1"
+      data-warn="1"
+      data-abw="0"
+      onclick="openCl('S08711')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08711</div><div class="oc-typ">Schiebetür</div></div>
+    <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="bdg b-amber">Glas prüfen</span><span class="oc-prog" id="p_S08711">0/12</span></div>
+  </button>
 <button class="oc lvl-amber" data-nr="S08715" data-level="amber"
       data-fg="0"
       data-warn="0"
@@ -814,15 +832,6 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
     <div class="oc-dot-col"></div>
     <div class="oc-body"><div class="oc-nr">S08716</div><div class="oc-typ">Pivottür</div></div>
     <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08716">0/12</span></div>
-  </button>
-<button class="oc lvl-green" data-nr="S08765" data-level="green"
-      data-fg="1"
-      data-warn="0"
-      data-abw="0"
-      onclick="openCl('S08765')">
-    <div class="oc-dot-col"></div>
-    <div class="oc-body"><div class="oc-nr">S08765</div><div class="oc-typ">Drehtür</div></div>
-    <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="oc-prog" id="p_S08765">0/10</span></div>
   </button>
 <button class="oc lvl-amber" data-nr="S08769" data-level="amber"
       data-fg="0"
@@ -985,6 +994,87 @@ body{font-family:var(--font-body);color:var(--black);min-height:100vh;-webkit-fo
     <div class="oc-dot-col"></div>
     <div class="oc-body"><div class="oc-nr">S08836</div><div class="oc-typ">Drehtür</div></div>
     <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08836">0/13</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08846" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08846')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08846</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08846">0/10</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08851" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08851')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08851</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08851">0/3</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08855" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08855')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08855</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08855">0/6</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08856" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08856')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08856</div><div class="oc-typ">Pivottür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08856">0/9</span></div>
+  </button>
+<button class="oc lvl-green" data-nr="S08858" data-level="green"
+      data-fg="1"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08858')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08858</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="oc-prog" id="p_S08858">0/13</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08862" data-level="amber"
+      data-fg="1"
+      data-warn="1"
+      data-abw="0"
+      onclick="openCl('S08862')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08862</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-green">Freigabe</span><span class="bdg b-amber">Glas prüfen</span><span class="oc-prog" id="p_S08862">0/13</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08864" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08864')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08864</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08864">0/3</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08865" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08865')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08865</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08865">0/3</span></div>
+  </button>
+<button class="oc lvl-amber" data-nr="S08866" data-level="amber"
+      data-fg="0"
+      data-warn="0"
+      data-abw="0"
+      onclick="openCl('S08866')">
+    <div class="oc-dot-col"></div>
+    <div class="oc-body"><div class="oc-nr">S08866</div><div class="oc-typ">Drehtür</div></div>
+    <div class="oc-right"><span class="bdg b-amber">keine Zeichnung</span><span class="oc-prog" id="p_S08866">0/3</span></div>
   </button></div>
   <div class="empty" id="empty" style="display:none">Keine Aufträge für diesen Filter.</div>
 </div>
@@ -1232,7 +1322,7 @@ Licht montiert</span></label><label class="l3-cb"><input type="checkbox" data-nr
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Schiebetür<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Schiebetür<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -1305,6 +1395,48 @@ inkl montiert</span></label><label class="l3-cb"><input type="checkbox" data-nr=
     <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
   </div>
 </div>
+<div class="checklist" id="cl_S07977" data-level="green">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S07977</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Freigabe FG-ZeichnungNoldNeu_2026-12-18 (1).pdf</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+
+  <div class="l3-top">
+    <div class="l3-right" style="width:100%">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Bestellungen auslösen</div>
+      </div>
+      
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc ok"><span class="lsd"></span>Freigabe vorhanden</div><div class="lsc ok"><span class="lsd"></span>Aufbau erkannt</div></div>
+  <div class="ab-block">
+    <div class="ab-label" style="color:#666;font-size:14px;font-weight:bold;padding:6px 12px 2px;border-top:1px solid #ddd;">S07977_1 — 1-flügelige Drehtür mit Slim-Zarge und Festelement (rechts)
+für lichtes Öffnungsmaß von: ca. 1349 x 2745 mm (BxH)</div>
+    <div style="padding:4px 12px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S07977" data-pos="1" data-pos-ges="2" data-sped="Keimeier und Finke" data-montage="" data-url="anleitung.html#S07977-1">🖨 Etikett drucken</button></div>
+    <div class="l3-draw" style="padding:8px 12px;"><svg viewBox="0 0 195 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">1000×2716</text><line x1="15" y1="102.0" x2="95" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="141.0" x2="95" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><rect x="15.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="15.0" y="126" width="3" height="10" fill="#0a0a0a"/><path d="M 15.0 180 Q 95.0 180 95.0 35" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><rect x="88.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text><rect x="100" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.2"/><text x="140.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">FE</text><text x="140.0" y="59" font-size="7" text-anchor="middle" fill="#555">310×2741</text><line x1="100" y1="102.0" x2="180" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="100" y1="141.0" x2="180" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><text x="140.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text></svg></div>
+    <div class="l3-cb-grid" style="padding:4px 12px 8px;"><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S07977" data-idx="3"><span class="lcbx"></span><span class="lcbt">Glasmaße nicht erkannt — manuell</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="4"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (von: ca. 1349 x 2745 mm (BxH))</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="5"><span class="lcbx"></span><span class="lcbt">Glas Drehtür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="6"><span class="lcbx"></span><span class="lcbt">Oberfläche Drehtür (RAL nach Wahl: Champagne) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="7"><span class="lcbx"></span><span class="lcbt">Drehtür-Maße 1000×2716 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="8"><span class="lcbx"></span><span class="lcbt">DIN L kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="9"><span class="lcbx"></span><span class="lcbt">mit SLIM-Griff 308 montiert und geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="10"><span class="lcbx"></span><span class="lcbt">2 Sprosse(n) DT waagerecht korrekt</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="11"><span class="lcbx"></span><span class="lcbt">Glas Festelement auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="12"><span class="lcbx"></span><span class="lcbt">Oberfläche Festelement (RAL nach Wahl: Champagne) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="13"><span class="lcbx"></span><span class="lcbt">Festelement-Maße 310×2741 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="14"><span class="lcbx"></span><span class="lcbt">2 Sprosse(n) FE waagerecht korrekt</span></label></div>
+  </div>
+  <div class="ab-block">
+    <div class="ab-label" style="color:#666;font-size:14px;font-weight:bold;padding:6px 12px 2px;border-top:1px solid #ddd;">S07977_2 — 1-flügelige Drehtür mit Slim-Zarge
+für lichtes Öffnungsmaß von: 995 x 2126 mm (BxH)</div>
+    <div style="padding:4px 12px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S07977" data-pos="2" data-pos-ges="2" data-sped="Keimeier und Finke" data-montage="" data-url="anleitung.html#S07977-2">🖨 Etikett drucken</button></div>
+    <div class="l3-draw" style="padding:8px 12px;"><svg viewBox="0 0 110 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">956×2097</text><line x1="15" y1="102.0" x2="95" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="141.0" x2="95" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><rect x="92.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="92.0" y="126" width="3" height="10" fill="#0a0a0a"/><path d="M 95.0 180 Q 15.0 180 15.0 35" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><rect x="16.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text></svg></div>
+    <div class="l3-cb-grid" style="padding:4px 12px 8px;"><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="15"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="16"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="17"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S07977" data-idx="18"><span class="lcbx"></span><span class="lcbt">Glasmaße nicht erkannt — manuell</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="19"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (von: 995 x 2126 mm (BxH))</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="20"><span class="lcbx"></span><span class="lcbt">Glas Drehtür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="21"><span class="lcbx"></span><span class="lcbt">Oberfläche Drehtür (RAL9016 weiß matt Feinstruktur) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="22"><span class="lcbx"></span><span class="lcbt">Drehtür-Maße 956×2097 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="23"><span class="lcbx"></span><span class="lcbt">DIN R kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="24"><span class="lcbx"></span><span class="lcbt">mit SLIM-Griff 308 montiert und geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S07977" data-idx="25"><span class="lcbx"></span><span class="lcbt">2 Sprosse(n) DT waagerecht korrekt</span></label></div>
+  </div>
+
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
 <div class="checklist" id="cl_S08028" data-level="green">
   <div class="cl-head">
     <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08028</span></div>
@@ -1325,7 +1457,7 @@ inkl montiert</span></label><label class="l3-cb"><input type="checkbox" data-nr=
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür · Blockzarge · 4 Felder / 3 Sp.<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Drehtür · Blockzarge · 4 Felder / 3 Sp.<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -1597,7 +1729,7 @@ für lichtes Öffnungsmaß von: 1000 x 2430 mm (BxH) (Austellungstür)</div>
     <div class="l3-right" style="width:100%">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür · Blockzarge · 2 Festelemente<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Drehtür · Blockzarge · 2 Festelemente<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="ok-m">1000 mm ✓</td></tr></tbody></table>
@@ -1771,7 +1903,7 @@ für lichtes Öffnungsmaß von 806 x 2730 mm (BxH)</div>
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -1854,7 +1986,7 @@ für lichtes Öffnungsmaß von: 1582 x 2162 mm (BxH)</div>
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -2150,7 +2282,7 @@ Dur)</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08495" 
     <div class="l3-right" style="width:100%">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Schiebetür<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Schiebetür<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -2426,7 +2558,7 @@ für lichtes Öffnungsmaß von: 840 x 1960 mm (BxH)</div>
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Schiebetür<br>Phase: Zuschnitt AW + ED</div>
+        <div class="l3-aufbau-b">Schiebetür<br>Phase: Fräsen RD+ED</div>
       </div>
       
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -3034,7 +3166,7 @@ für lichtes Öffnungsmaß von: 1862 x 1948 mm (BxH)</div>
     <div class="l3-right">
       <div class="l3-aufbau">
         <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür · 4 Felder / 3 Sp.<br>Phase: Produktionszeichnung erstellen ED+HS</div>
+        <div class="l3-aufbau-b">Drehtür · 4 Felder / 3 Sp.<br>Phase: Bestellungen auslösen</div>
       </div>
       <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
       <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
@@ -3341,6 +3473,43 @@ Spro)</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08705"
     <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
   </div>
 </div>
+<div class="checklist" id="cl_S08711" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08711</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Schiebetür</div>
+      <div class="cl-sub">Freigabe FG-ZeichnungBüchler_2026-12-21.pdf</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08711" data-pos="1" data-pos-ges="1" data-sped="WKS SÜD" data-montage="" data-url="anleitung.html#S08711-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Elemente aus Auftragszeilen</div>
+      <div class="l3-draw"><svg viewBox="0 0 110 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><line x1="15" y1="40" x2="95" y2="40" stroke="#0a0a0a" stroke-width="3"/><rect x="32.5" y="37" width="5" height="6" fill="#0a0a0a"/><rect x="72.5" y="37" width="5" height="6" fill="#0a0a0a"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">ST</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">850×2018</text><line x1="15" y1="92.2" x2="95" y2="92.2" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="121.5" x2="95" y2="121.5" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="150.8" x2="95" y2="150.8" stroke="#0a0a0a" stroke-width="1.2"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Satiniert</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Schiebetür<br>Phase: Bestellungen auslösen</div>
+      </div>
+      <div class="l3-warn">⚠ Satiniertes Glas prüfen</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc ok"><span class="lsd"></span>Freigabe vorhanden</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (12)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIDE-Griff (Klebegriff) geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08711" data-idx="3"><span class="lcbx"></span><span class="lcbt">Satiniertes Glas prüfen</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08711" data-idx="4"><span class="lcbx"></span><span class="lcbt">Glasmaße nicht erkannt — manuell</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="5"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (von: 800 x 2100 mm (BxH))</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="6"><span class="lcbx"></span><span class="lcbt">Glas Schiebetür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="7"><span class="lcbx"></span><span class="lcbt">Oberfläche Schiebetür (RAL9005 Schwarz matt Feinstruktur (107)) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="8"><span class="lcbx"></span><span class="lcbt">Schiebetür-Maße 850×2018 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="9"><span class="lcbx"></span><span class="lcbt">DIN L Schiebetür kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="10"><span class="lcbx"></span><span class="lcbt">Laufschiene geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08711" data-idx="11"><span class="lcbx"></span><span class="lcbt">Bodenführung verpackt</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
 <div class="checklist" id="cl_S08715" data-level="amber">
   <div class="cl-head">
     <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08715</span></div>
@@ -3415,43 +3584,6 @@ inkl montiert</span></label><label class="l3-cb"><input type="checkbox" data-nr=
   <div class="l3-checks">
     <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (12)</div>
     <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="3"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (von: 2173 x 2762 mm (BxH))</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="4"><span class="lcbx"></span><span class="lcbt">Glas Pivottür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="5"><span class="lcbx"></span><span class="lcbt">Oberfläche Pivottür (RAL9005 Schwarz matt Feinstruktur (107)) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="6"><span class="lcbx"></span><span class="lcbt">Pivottür-Maße 1081×2745 mm geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08716" data-idx="7"><span class="lcbx"></span><span class="lcbt">Drehpunkt oben korrekt montiert</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08716" data-idx="8"><span class="lcbx"></span><span class="lcbt">Drehpunkt unten korrekt montiert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="9"><span class="lcbx"></span><span class="lcbt">Glas Festelement auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="10"><span class="lcbx"></span><span class="lcbt">Oberfläche Festelement (RAL9005 Schwarz matt Feinstruktur (107)) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08716" data-idx="11"><span class="lcbx"></span><span class="lcbt">Festelement-Maße 1080×2745 mm geprüft</span></label></div>
-  </div>
-  <div class="cl-foot">
-    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
-    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
-    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
-  </div>
-</div>
-<div class="checklist" id="cl_S08765" data-level="green">
-  <div class="cl-head">
-    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08765</span></div>
-    <div class="cl-title">
-      <div class="cl-main">Drehtür · 6 Felder / 2 Sp.</div>
-      <div class="cl-sub">DIN L · Freigabe S08765.pdf</div>
-    </div>
-    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
-  </div>
-
-  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08765" data-pos="1" data-pos-ges="1" data-sped="WKS Stuttgart" data-montage="" data-url="anleitung.html#S08765-1">🖨 Etikett drucken</button></div>
-  <div class="l3-top">
-    <div class="l3-left">
-      <div class="l3-left-h">◳ Elemente aus Auftragszeilen</div>
-      <div class="l3-draw"><svg viewBox="0 0 110 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">973×2013</text><line x1="55.0" y1="63" x2="55.0" y2="180" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="102.0" x2="95" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="141.0" x2="95" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><rect x="15.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="15.0" y="126" width="3" height="10" fill="#0a0a0a"/><path d="M 15.0 180 Q 95.0 180 95.0 35" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><rect x="88.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text></svg></div>
-      
-    </div>
-    <div class="l3-right">
-      <div class="l3-aufbau">
-        <div class="l3-aufbau-h">Aufbau erkannt</div>
-        <div class="l3-aufbau-b">Drehtür · 6 Felder / 2 Sp.<br>Phase: Zuschnitt AW + ED</div>
-      </div>
-      
-      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
-    </div>
-  </div>
-  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc ok"><span class="lsd"></span>Freigabe vorhanden</div><div class="lsc ok"><span class="lsd"></span>Aufbau erkannt</div></div>
-  <div class="l3-checks">
-    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (10)</div>
-    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08765" data-idx="3"><span class="lcbx"></span><span class="lcbt">Glasmaße nicht erkannt — manuell</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="4"><span class="lcbx"></span><span class="lcbt">Glas Drehtür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="5"><span class="lcbx"></span><span class="lcbt">Oberfläche Drehtür (RAL9005 Schwarz matt Feinstruktur) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="6"><span class="lcbx"></span><span class="lcbt">Drehtür-Maße 973×2013 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="7"><span class="lcbx"></span><span class="lcbt">DIN L kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="8"><span class="lcbx"></span><span class="lcbt">mit SLIM-Griff 308 montiert und geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08765" data-idx="9"><span class="lcbx"></span><span class="lcbt">Klebesprossen für Fenster / Felder angebracht</span></label></div>
   </div>
   <div class="cl-foot">
     <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
@@ -4143,10 +4275,346 @@ Türblatt)</span></label><label class="l3-cb"><input type="checkbox" data-nr="S0
     <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
     <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
   </div>
+</div>
+<div class="checklist" id="cl_S08846" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08846</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08846" data-pos="1" data-pos-ges="1" data-sped="WKS Stuttgart" data-montage="" data-url="anleitung.html#S08846-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Elemente aus Auftragszeilen</div>
+      <div class="l3-draw"><svg viewBox="0 0 110 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">951×2011</text><line x1="55.0" y1="63" x2="55.0" y2="180" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="102.0" x2="95" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="141.0" x2="95" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><rect x="92.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="92.0" y="126" width="3" height="10" fill="#0a0a0a"/><path d="M 95.0 180 Q 15.0 180 15.0 35" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><rect x="16.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Produktionszeichnung erstellen ED+HS</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (10)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="3"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (von: 990 x 2040 mm (BxH)
+Maße )</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="4"><span class="lcbx"></span><span class="lcbt">Glas Drehtür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="5"><span class="lcbx"></span><span class="lcbt">Oberfläche Drehtür (RAL9005 Schwarz matt Feinstruktur) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="6"><span class="lcbx"></span><span class="lcbt">Drehtür-Maße 951×2011 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="7"><span class="lcbx"></span><span class="lcbt">DIN R kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="8"><span class="lcbx"></span><span class="lcbt">mit SLIM-Griff 308 montiert und geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08846" data-idx="9"><span class="lcbx"></span><span class="lcbt">Klebesprossen für Fenster / Felder angebracht</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08851" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08851</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08851" data-pos="1" data-pos-ges="1" data-sped="Schweiz - Keimeier und Finke" data-montage="" data-url="anleitung.html#S08851-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Skizze aus Auftragsdaten</div>
+      <div class="l3-draw"><svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" font-family="Barlow, sans-serif"><rect x="2" y="2" width="276" height="196" fill="none" stroke="#0a0a0a" stroke-width="1"/><rect x="24.0" y="30" width="96.0" height="142" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="72.0" y="48" font-size="9.5" text-anchor="middle" font-weight="800">DT</text><rect x="118.0" y="71" width="3" height="12" fill="#0a0a0a"/><rect x="118.0" y="118" width="3" height="12" fill="#0a0a0a"/><rect x="114.0" y="89" width="5" height="24" rx="2" fill="#0a0a0a"/><text x="24" y="193" font-size="9" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Bestellungen auslösen</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (3)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08851" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08851" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08851" data-idx="2"><span class="lcbx"></span><span class="lcbt">Maße gegen Zeichnung geprüft</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08855" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08855</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür · 6 Felder / 2 Sp.</div>
+      <div class="cl-sub">DIN L · Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08855" data-pos="1" data-pos-ges="1" data-sped="WKS SÜD" data-montage="Montage durch Flynn" data-url="anleitung.html#S08855-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Skizze aus Auftragsdaten</div>
+      <div class="l3-draw"><svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" font-family="Barlow, sans-serif"><rect x="2" y="2" width="276" height="196" fill="none" stroke="#0a0a0a" stroke-width="1"/><rect x="24.0" y="30" width="96.0" height="142" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><rect x="26.0" y="32.0" width="44.0" height="43.3" fill="white" stroke="none"/><rect x="26.0" y="79.3" width="44.0" height="43.3" fill="white" stroke="none"/><rect x="26.0" y="126.7" width="44.0" height="43.3" fill="white" stroke="none"/><rect x="74.0" y="32.0" width="44.0" height="43.3" fill="white" stroke="none"/><rect x="74.0" y="79.3" width="44.0" height="43.3" fill="white" stroke="none"/><rect x="74.0" y="126.7" width="44.0" height="43.3" fill="white" stroke="none"/><line x1="24.0" y1="77.3" x2="120.0" y2="77.3" stroke="#0a0a0a" stroke-width="1.5"/><line x1="24.0" y1="124.7" x2="120.0" y2="124.7" stroke="#0a0a0a" stroke-width="1.5"/><line x1="72.0" y1="30.0" x2="72.0" y2="172.0" stroke="#0a0a0a" stroke-width="1.5"/><rect x="23.0" y="71" width="3" height="12" fill="#0a0a0a"/><rect x="23.0" y="118" width="3" height="12" fill="#0a0a0a"/><rect x="114.0" y="89" width="5" height="24" rx="2" fill="#0a0a0a"/><path d="M 120.0 172 Q 24.0 172 24.0 30" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><text x="24" y="193" font-size="9" fill="#666">Klarglas · 6 Felder</text><text x="256" y="193" font-size="9" text-anchor="end" font-weight="700" fill="#444">DIN L</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür · 6 Felder / 2 Sp.<br>Phase: Produktionszeichnung erstellen ED+HS</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (6)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08855" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08855" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08855" data-idx="2"><span class="lcbx"></span><span class="lcbt">Maße gegen Zeichnung geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08855" data-idx="3"><span class="lcbx"></span><span class="lcbt">DIN L kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08855" data-idx="4"><span class="lcbx"></span><span class="lcbt">2 Sprosse(n) waagerecht korrekt sitzend</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08855" data-idx="5"><span class="lcbx"></span><span class="lcbt">1 Sprosse(n) senkrecht korrekt sitzend</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08856" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08856</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Pivottür</div>
+      <div class="cl-sub">Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08856" data-pos="1" data-pos-ges="1" data-sped="WKS SÜD" data-montage="" data-url="anleitung.html#S08856-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Elemente aus Auftragszeilen</div>
+      <div class="l3-draw"><svg viewBox="0 0 110 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">PIV (2x)</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">861×2461</text><rect x="88.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Pivottür<br>Phase: Produktionszeichnung erstellen ED+HS</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (9)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="3"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (von: 1740 x 2478 mm (BxH))</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="4"><span class="lcbx"></span><span class="lcbt">Glas Pivottür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="5"><span class="lcbx"></span><span class="lcbt">Oberfläche Pivottür (RAL9005 Schwarz matt Feinstruktur (107)) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08856" data-idx="6"><span class="lcbx"></span><span class="lcbt">Pivottür-Maße 861×2461 mm geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08856" data-idx="7"><span class="lcbx"></span><span class="lcbt">Drehpunkt oben korrekt montiert</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08856" data-idx="8"><span class="lcbx"></span><span class="lcbt">Drehpunkt unten korrekt montiert</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08858" data-level="green">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08858</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Freigabe Freigabezeichnung 2flg. Drehtür mit Seitenelementen 649803.pdf</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08858" data-pos="1" data-pos-ges="1" data-sped="Keimeier und Finke" data-montage="" data-url="anleitung.html#S08858-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Elemente aus Auftragszeilen</div>
+      <div class="l3-draw"><svg viewBox="0 0 365 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">759×2287</text><line x1="55.0" y1="63" x2="55.0" y2="180" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="102.0" x2="95" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="141.0" x2="95" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><rect x="92.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="92.0" y="126" width="3" height="10" fill="#0a0a0a"/><rect x="88.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text><rect x="100" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="140.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="140.0" y="59" font-size="7" text-anchor="middle" fill="#555">759×2287</text><line x1="140.0" y1="63" x2="140.0" y2="180" stroke="#0a0a0a" stroke-width="1.2"/><line x1="100" y1="102.0" x2="180" y2="102.0" stroke="#0a0a0a" stroke-width="1.2"/><line x1="100" y1="141.0" x2="180" y2="141.0" stroke="#0a0a0a" stroke-width="1.2"/><rect x="177.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="177.0" y="126" width="3" height="10" fill="#0a0a0a"/><rect x="173.0" y="96" width="5" height="22" rx="2" fill="#0a0a0a"/><text x="140.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text><rect x="185" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.2"/><text x="225.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">FE</text><text x="225.0" y="59" font-size="7" text-anchor="middle" fill="#555">758×2312</text><text x="225.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text><rect x="270" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.2"/><text x="310.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">FE</text><text x="310.0" y="59" font-size="7" text-anchor="middle" fill="#555">758×2312</text><text x="310.0" y="202" font-size="7" text-anchor="middle" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Produktionszeichnung erstellen ED+HS</div>
+      </div>
+      
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc ok"><span class="lsd"></span>Freigabe vorhanden</div><div class="lsc ok"><span class="lsd"></span>Aufbau erkannt</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (13)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08858" data-idx="3"><span class="lcbx"></span><span class="lcbt">Glasmaße nicht erkannt — manuell</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="4"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (B x H: 3078 x 2316 mm
+Türblätt)</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="5"><span class="lcbx"></span><span class="lcbt">Glas Drehtür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="6"><span class="lcbx"></span><span class="lcbt">Oberfläche Drehtür (RAL9005 Schwarz matt Feinstruktur) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="7"><span class="lcbx"></span><span class="lcbt">Drehtür-Maße 759×2287 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="8"><span class="lcbx"></span><span class="lcbt">mit SLIM-Griff 604 montiert und geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="9"><span class="lcbx"></span><span class="lcbt">Klebesprossen für Fenster / Felder angebracht</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="10"><span class="lcbx"></span><span class="lcbt">Glas Festelement auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="11"><span class="lcbx"></span><span class="lcbt">Oberfläche Festelement (RAL9005 Schwarz matt Feinstruktur (107)) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08858" data-idx="12"><span class="lcbx"></span><span class="lcbt">Festelement-Maße 758×2312 mm geprüft</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08862" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08862</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Freigabe Freigabezeichnung 2flg. Drehtür 646864.pdf</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08862" data-pos="1" data-pos-ges="1" data-sped="WKS SÜD" data-montage="" data-url="anleitung.html#S08862-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Elemente aus Auftragszeilen</div>
+      <div class="l3-draw"><svg viewBox="0 0 195 210" xmlns="http://www.w3.org/2000/svg" font-family="Barlow,sans-serif"><rect x="15" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="55.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="55.0" y="59" font-size="7" text-anchor="middle" fill="#555">720×1951</text><line x1="15" y1="92.2" x2="95" y2="92.2" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="121.5" x2="95" y2="121.5" stroke="#0a0a0a" stroke-width="1.2"/><line x1="15" y1="150.8" x2="95" y2="150.8" stroke="#0a0a0a" stroke-width="1.2"/><rect x="15.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="15.0" y="126" width="3" height="10" fill="#0a0a0a"/><path d="M 15.0 180 Q 95.0 180 95.0 35" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><text x="55.0" y="202" font-size="7" text-anchor="middle" fill="#666">Satiniert</text><rect x="100" y="35" width="80" height="145" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="140.0" y="48" font-size="9.5" font-weight="800" text-anchor="middle">DT_SZ</text><text x="140.0" y="59" font-size="7" text-anchor="middle" fill="#555">720×1951</text><line x1="100" y1="92.2" x2="180" y2="92.2" stroke="#0a0a0a" stroke-width="1.2"/><line x1="100" y1="121.5" x2="180" y2="121.5" stroke="#0a0a0a" stroke-width="1.2"/><line x1="100" y1="150.8" x2="180" y2="150.8" stroke="#0a0a0a" stroke-width="1.2"/><rect x="177.0" y="78" width="3" height="10" fill="#0a0a0a"/><rect x="177.0" y="126" width="3" height="10" fill="#0a0a0a"/><path d="M 180.0 180 Q 100.0 180 100.0 35" fill="none" stroke="#bbb" stroke-width="0.8" stroke-dasharray="3 3"/><text x="140.0" y="202" font-size="7" text-anchor="middle" fill="#666">Satiniert</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Produktionszeichnung erstellen ED+HS</div>
+      </div>
+      <div class="l3-warn">⚠ Satiniertes Glas prüfen</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc ok"><span class="lsd"></span>Freigabe vorhanden</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (13)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="2"><span class="lcbx"></span><span class="lcbt">Griff: SLIM-Griff geprüft</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08862" data-idx="3"><span class="lcbx"></span><span class="lcbt">Satiniertes Glas prüfen</span></label><label class="l3-cb warn-it"><input type="checkbox" data-nr="S08862" data-idx="4"><span class="lcbx"></span><span class="lcbt">Glasmaße nicht erkannt — manuell</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="5"><span class="lcbx"></span><span class="lcbt">Gesamtmaß Öffnung geprüft (B x H: 1484 x 1980 mm
+Türblätt)</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="6"><span class="lcbx"></span><span class="lcbt">Glas Drehtür auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="7"><span class="lcbx"></span><span class="lcbt">Oberfläche Drehtür (RAL9005 Schwarz matt Feinstruktur) sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="8"><span class="lcbx"></span><span class="lcbt">Drehtür-Maße 720×1951 mm geprüft</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="9"><span class="lcbx"></span><span class="lcbt">DIN L kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="10"><span class="lcbx"></span><span class="lcbt">3 Sprosse(n) DT waagerecht korrekt</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="11"><span class="lcbx"></span><span class="lcbt">DIN R kontrolliert</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08862" data-idx="12"><span class="lcbx"></span><span class="lcbt">mit SLIM-Griff 160 montiert und geprüft</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08864" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08864</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08864" data-pos="1" data-pos-ges="1" data-sped="WKS SÜD" data-montage="" data-url="anleitung.html#S08864-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Skizze aus Auftragsdaten</div>
+      <div class="l3-draw"><svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" font-family="Barlow, sans-serif"><rect x="2" y="2" width="276" height="196" fill="none" stroke="#0a0a0a" stroke-width="1"/><rect x="24.0" y="30" width="96.0" height="142" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="72.0" y="48" font-size="9.5" text-anchor="middle" font-weight="800">DT</text><rect x="118.0" y="71" width="3" height="12" fill="#0a0a0a"/><rect x="118.0" y="118" width="3" height="12" fill="#0a0a0a"/><rect x="114.0" y="89" width="5" height="24" rx="2" fill="#0a0a0a"/><text x="24" y="193" font-size="9" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Bestellungen auslösen</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (3)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08864" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08864" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08864" data-idx="2"><span class="lcbx"></span><span class="lcbt">Maße gegen Zeichnung geprüft</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08865" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08865</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08865" data-pos="1" data-pos-ges="1" data-sped="Schweiz - Keimeier und Finke" data-montage="" data-url="anleitung.html#S08865-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Skizze aus Auftragsdaten</div>
+      <div class="l3-draw"><svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" font-family="Barlow, sans-serif"><rect x="2" y="2" width="276" height="196" fill="none" stroke="#0a0a0a" stroke-width="1"/><rect x="24.0" y="30" width="96.0" height="142" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="72.0" y="48" font-size="9.5" text-anchor="middle" font-weight="800">DT</text><rect x="118.0" y="71" width="3" height="12" fill="#0a0a0a"/><rect x="118.0" y="118" width="3" height="12" fill="#0a0a0a"/><rect x="114.0" y="89" width="5" height="24" rx="2" fill="#0a0a0a"/><text x="24" y="193" font-size="9" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Bestellungen auslösen</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (3)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08865" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08865" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08865" data-idx="2"><span class="lcbx"></span><span class="lcbt">Maße gegen Zeichnung geprüft</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
+</div>
+<div class="checklist" id="cl_S08866" data-level="amber">
+  <div class="cl-head">
+    <div class="cl-auftr"><label>Auftrag</label><span class="cl-nr">S08866</span></div>
+    <div class="cl-title">
+      <div class="cl-main">Drehtür</div>
+      <div class="cl-sub">Keine Zeichnung</div>
+    </div>
+    <div class="cl-logo"><svg width="13" height="10" viewBox="0 0 18 14" style="transform:rotate(-45deg)"><path d="M9 1L17 13H1L9 1Z" fill="#fff"/></svg></div>
+  </div>
+  <div style="background:#FF6B00;color:#fff;padding:8px 12px;font-size:12px;border-radius:4px;margin-bottom:8px;">⚠ Vorschau — erstellt auf Basis der Odoo-Auftragslogik. Keine Planungsunterlage (PDF) gefunden.</div>
+  <div style="padding:6px 14px 2px;"><button class="oc-print-btn" onclick="flynnPrintLabel(this)" data-snr="S08866" data-pos="1" data-pos-ges="1" data-sped="Schweiz - Keimeier und Finke" data-montage="" data-url="anleitung.html#S08866-1">🖨 Etikett drucken</button></div>
+  <div class="l3-top">
+    <div class="l3-left">
+      <div class="l3-left-h">◳ Skizze aus Auftragsdaten</div>
+      <div class="l3-draw"><svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" font-family="Barlow, sans-serif"><rect x="2" y="2" width="276" height="196" fill="none" stroke="#0a0a0a" stroke-width="1"/><rect x="24.0" y="30" width="96.0" height="142" fill="white" stroke="#0a0a0a" stroke-width="1.8"/><text x="72.0" y="48" font-size="9.5" text-anchor="middle" font-weight="800">DT</text><rect x="118.0" y="71" width="3" height="12" fill="#0a0a0a"/><rect x="118.0" y="118" width="3" height="12" fill="#0a0a0a"/><rect x="114.0" y="89" width="5" height="24" rx="2" fill="#0a0a0a"/><text x="24" y="193" font-size="9" fill="#666">Klarglas</text></svg></div>
+      
+    </div>
+    <div class="l3-right">
+      <div class="l3-aufbau">
+        <div class="l3-aufbau-h">Aufbau erkannt</div>
+        <div class="l3-aufbau-b">Drehtür<br>Phase: Bestellungen auslösen</div>
+      </div>
+      <div class="l3-warn">⚠ Keine Freigabezeichnung — Skizze aus Auftragsdaten</div>
+      <table class="l3-mass"><tbody><tr><td>Türbreite</td><td class="na-m">aus Zeichnung</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="lean-stripe"><div class="lsc na"><span class="lsd"></span>Maß aus Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Keine Zeichnung</div><div class="lsc warn"><span class="lsd"></span>Glas/Sonder prüfen</div></div>
+  <div class="l3-checks">
+    <div class="l3-checks-h"><span class="lsd acc"></span>Prüfpunkte (3)</div>
+    <div class="l3-cb-grid"><label class="l3-cb"><input type="checkbox" data-nr="S08866" data-idx="0"><span class="lcbx"></span><span class="lcbt">Glas auf Kratzer / Fehler</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08866" data-idx="1"><span class="lcbx"></span><span class="lcbt">Oberfläche / RAL sauber</span></label><label class="l3-cb"><input type="checkbox" data-nr="S08866" data-idx="2"><span class="lcbx"></span><span class="lcbt">Maße gegen Zeichnung geprüft</span></label></div>
+  </div>
+  <div class="cl-foot">
+    <div class="cl-sign"><label>Geprüft von</label><div class="sign-line"></div></div>
+    <div class="cl-sign"><label>Datum</label><div class="sign-line"></div></div>
+    <div class="cl-stamp"><div class="sc"><div class="s1">HAND-<br>GEFERTIGT</div><div class="s2">OWL</div></div></div>
+  </div>
 </div></div>
 
 <script>
-var COUNTS={"S02489": 10, "S02518": 12, "S03544": 10, "S06110": 11, "S06785": 10, "S07449": 10, "S07510": 10, "S07875": 18, "S08028": 13, "S08068": 10, "S08072": 10, "S08075": 23, "S08102": 18, "S08142": 10, "S08152": 12, "S08157": 24, "S08164": 17, "S08258": 16, "S08361": 12, "S08382": 11, "S08390": 23, "S08425": 15, "S08443": 15, "S08456": 11, "S08460": 11, "S08476": 10, "S08488": 11, "S08489": 10, "S08495": 15, "S08498": 19, "S08508": 13, "S08510": 16, "S08512": 11, "S08515": 14, "S08525": 5, "S08527": 10, "S08547": 11, "S08556": 11, "S08563": 14, "S08565": 11, "S08579": 15, "S08582": 10, "S08585": 24, "S08590": 10, "S08596": 10, "S08608": 3, "S08609": 24, "S08628": 13, "S08632": 10, "S08635": 10, "S08659": 17, "S08661": 6, "S08686": 22, "S08687": 21, "S08689": 18, "S08690": 10, "S08691": 17, "S08705": 18, "S08706": 11, "S08715": 15, "S08716": 12, "S08765": 10, "S08769": 8, "S08773": 10, "S08774": 10, "S08775": 11, "S08777": 14, "S08779": 8, "S08781": 10, "S08795": 3, "S08798": 4, "S08801": 15, "S08802": 9, "S08803": 12, "S08804": 13, "S08806": 7, "S08810": 10, "S08831": 10, "S08834": 19, "S08836": 13};
+var COUNTS={"S02489": 10, "S02518": 12, "S03544": 10, "S06110": 11, "S06785": 10, "S07449": 10, "S07510": 10, "S07875": 18, "S07977": 19, "S08028": 13, "S08068": 10, "S08072": 10, "S08075": 23, "S08102": 18, "S08142": 10, "S08152": 12, "S08157": 24, "S08164": 17, "S08258": 16, "S08361": 12, "S08382": 11, "S08390": 23, "S08425": 15, "S08443": 15, "S08456": 11, "S08460": 11, "S08476": 10, "S08488": 11, "S08489": 10, "S08495": 15, "S08498": 19, "S08508": 13, "S08510": 16, "S08512": 11, "S08515": 14, "S08525": 5, "S08527": 10, "S08547": 11, "S08556": 11, "S08563": 14, "S08565": 11, "S08579": 15, "S08582": 10, "S08585": 24, "S08590": 10, "S08596": 10, "S08608": 3, "S08609": 24, "S08628": 13, "S08632": 10, "S08635": 10, "S08659": 17, "S08661": 6, "S08686": 22, "S08687": 21, "S08689": 18, "S08690": 10, "S08691": 17, "S08705": 18, "S08706": 11, "S08711": 12, "S08715": 15, "S08716": 12, "S08769": 8, "S08773": 10, "S08774": 10, "S08775": 11, "S08777": 14, "S08779": 8, "S08781": 10, "S08795": 3, "S08798": 4, "S08801": 15, "S08802": 9, "S08803": 12, "S08804": 13, "S08806": 7, "S08810": 10, "S08831": 10, "S08834": 19, "S08836": 13, "S08846": 10, "S08851": 3, "S08855": 6, "S08856": 9, "S08858": 13, "S08862": 13, "S08864": 3, "S08865": 3, "S08866": 3};
 var STORE="flynn_chk_v1";
 var chipF="all";
 var ODOO_URL="https://flynn42-odoo.odoo.com";
@@ -4204,7 +4672,7 @@ function closeCl(){
   document.getElementById('overview').style.display='block';
   document.getElementById('backBtn').style.display='none';
   document.getElementById('printBtn').style.display='none';
-  document.getElementById('phsub').textContent='80 Aufträge · Stand 18.12.2026';
+  document.getElementById('phsub').textContent='90 Aufträge · Stand 21.12.2026';
   document.querySelectorAll('.checklist').forEach(function(c){c.classList.remove('show');});
 }
 function setChip(el){
